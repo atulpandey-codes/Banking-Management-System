@@ -55,3 +55,5 @@ Banking-Management-System/
 
 ## Author
 Atul Pandey
+
+![Banking management system](images/output.png)
