@@ -1,0 +1,20 @@
+# Executable files
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# VS Code
+.vscode/
+
+# Build folders
+build/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Log files
+*.log
